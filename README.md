@@ -6,7 +6,7 @@ This repository contains documentation of the underwater unmanned systems labora
 
 All materials provided in this repository are made available exclusively for the review and evaluation of the thesis entitled:
 
-**Research on Cooperative Decision-Making for Multiple AUVs under Underwater Wireless Optical Network Communication Constraints**
+**Multi-AUV Cooperative Decision-Making under theCommunication Constraints of Underwater Wireless Optical Networks**
 
 （水下无线光网络通信约束下的多AUV协同决策研究）
 

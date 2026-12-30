@@ -20,15 +20,24 @@
 
 &emsp;&emsp;除上述常规通信场景外，团队还开展了非视距通信、隔玻璃通信及水—空气跨介质通信实验，如图 1.14（f）—（i）所示。在非视距通信场景中，收发端的光轴未直接对准，可用于研究光信号通过散射或反射等间接传播路径到达接收端的条件。在隔玻璃通信场景中，光信号需要穿过不同介质之间的界面，可用于考察介质界面反射、折射及透射损耗对光信号传播的影响。在水—空气跨介质通信场景中，通信节点分别布设于水下与空气环境中，为研究光信号跨越水面时的传播特性以及水下设备与水面平台之间的信息交互提供了实验条件。上述多场景实验拓展了水下光通信系统在不同空间布设及传播条件下的研究范围，为复杂水域环境中的通信链路设计与设备部署提供了参考。
 
-<p align="center"><img src="assets/media/image42.jpeg" width="223"></p>
+<p align="center"><img src="assets/media/image42.jpeg" width="35%"></p>
 
 <p align="center">图 1.11　智能水下光通信系统获日内瓦国际发明展金奖证书</p>
-<p align="center"><img src="assets/media/image43.png" alt="（a）水下光链路现场试验" width="616"></p>
 
-<p align="center">图 1.12水下光链路现场实验</p>
-<p align="center"><img src="assets/media/image44.png" width="608"></p>
+<p align="center">
+<img src="assets/media/image43.png" width="100%" alt="水下光链路现场实验">
+</p>
 
-<p align="center">图 1.13不同水域及昼夜光照条件下的观测</p>
-<p align="center"><img src="assets/media/image45.png" width="597"></p>
+<p align="center">图 1.12　水下光链路现场实验</p>
 
-<p align="center">图 1.14多场景通信实验与布置</p>
+<p align="center">
+<img src="assets/media/image44.png" width="100%" alt="不同水域及昼夜光照条件下的观测">
+</p>
+
+<p align="center">图 1.13　不同水域及昼夜光照条件下的观测</p>
+
+<p align="center">
+<img src="assets/media/image45.png" width="100%" alt="多场景通信实验与布置">
+</p>
+
+<p align="center">图 1.14　多场景通信实验与布置</p>

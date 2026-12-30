@@ -8,18 +8,78 @@
 
 <p align="center">表 3.3　节点通信数据字段及说明</p>
 
-| **序号** | **数据字段** | **单位或类型** | **数据说明**                       |
-|----------|--------------|----------------|------------------------------------|
-| 1        | 天气条件     | 数值型         | 通信实验对应的天气状况             |
-| 2        | 采样秒       | s              | 通信性能记录对应的相对时间         |
-| 3        | 实验场景     | 数值型         | 通信节点所在实验环境               |
-| 4        | 通信距离     | m              | 发送节点与接收节点之间的距离       |
-| 5        | 丢包率       | 数值型         | 数据分组传输过程中的丢失情况       |
-| 6        | 信噪比       | dB             | 接收信号与噪声的相对强度           |
-| 7        | 时延         | ms             | 节点间数据传输的时间开销           |
-| 8        | 吞吐量       | kbit/s         | 单位时间内完成的数据传输量         |
-| 9        | 误码率       | 数值型         | 错误比特占参与比对比特的比例       |
-| 10       | 能耗         | J              | 指定计量对象在统计时段内的能源消耗 |
+<table align="center">
+  <thead>
+    <tr>
+      <th>序号</th>
+      <th>数据字段</th>
+      <th>单位或类型</th>
+      <th>数据说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">1</td>
+      <td>天气条件</td>
+      <td align="center">数值型</td>
+      <td>通信实验对应的天气状况</td>
+    </tr>
+    <tr>
+      <td align="center">2</td>
+      <td>采样秒</td>
+      <td align="center">s</td>
+      <td>通信性能记录对应的相对时间</td>
+    </tr>
+    <tr>
+      <td align="center">3</td>
+      <td>实验场景</td>
+      <td align="center">数值型</td>
+      <td>通信节点所在实验环境</td>
+    </tr>
+    <tr>
+      <td align="center">4</td>
+      <td>通信距离</td>
+      <td align="center">m</td>
+      <td>发送节点与接收节点之间的距离</td>
+    </tr>
+    <tr>
+      <td align="center">5</td>
+      <td>丢包率</td>
+      <td align="center">数值型</td>
+      <td>数据分组传输过程中的丢失情况</td>
+    </tr>
+    <tr>
+      <td align="center">6</td>
+      <td>信噪比</td>
+      <td align="center">dB</td>
+      <td>接收信号与噪声的相对强度</td>
+    </tr>
+    <tr>
+      <td align="center">7</td>
+      <td>时延</td>
+      <td align="center">ms</td>
+      <td>节点间数据传输的时间开销</td>
+    </tr>
+    <tr>
+      <td align="center">8</td>
+      <td>吞吐量</td>
+      <td align="center">kbit/s</td>
+      <td>单位时间内完成的数据传输量</td>
+    </tr>
+    <tr>
+      <td align="center">9</td>
+      <td>误码率</td>
+      <td align="center">数值型</td>
+      <td>错误比特占参与比对比特的比例</td>
+    </tr>
+    <tr>
+      <td align="center">10</td>
+      <td>能耗</td>
+      <td align="center">J</td>
+      <td>指定计量对象在统计时段内的能源消耗</td>
+    </tr>
+  </tbody>
+</table>
 
 &emsp;&emsp;为直观展示节点光通信性能数据的记录形式、字段组成及不同通信工况下的链路传输情况，本文选取部分具有代表性的通信实验数据进行展示。考虑到原始通信数据量较大，文档中节选不同实验日期、天气条件、实验场景、通信距离及采样时段下的节点通信记录，保留相应工况下的丢包率、信噪比、时延、吞吐量、误码率及能耗等性能指标。部分节点光通信性能数据如下所示，完整数据文件及相关说明材料通过 GitHub 提供，便于后续数据查阅、通信性能分析及实验结果复核。
 

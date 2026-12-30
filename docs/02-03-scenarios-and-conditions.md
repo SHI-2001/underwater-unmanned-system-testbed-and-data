@@ -38,16 +38,33 @@
 
 &emsp;&emsp;在水域环境设置方面，分别结合室内水池、近岸水域及近海水域的实际环境条件开展通信数据采集，记录不同水域中的水温、浊度、环境照度及其他可获取的水体光学参数。通过对比不同水体环境下的通信性能数据，可分析水体光学特性变化与有效通信距离、信号接收质量及数据传输可靠性之间的关系。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image56.jpeg" width="256"></p>
-<p align="center">（a）机器人水下作业</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image57.png" width="253"></p>
-<p align="center">（b）自然环境中的贝类目标</p></td>
-</tr><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image58.jpeg" width="253"></p>
-<p align="center">（c）水域搜索任务靶标</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image59.gif" width="156"></p>
-<p align="center">（d）水下光束</p></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="21.43%" align="center" valign="top">
+<img src="assets/media/image56.jpeg" width="100%" alt="机器人水下作业">
+<br><br>
+（a）机器人水下作业
+</td>
+<td width="33.90%" align="center" valign="top">
+<img src="assets/media/image57.png" width="100%" alt="自然环境中的贝类目标">
+<br><br>
+（b）自然环境中的贝类目标
+</td>
+<td width="28.92%" align="center" valign="top">
+<img src="assets/media/image58.jpg" width="100%" alt="水域搜索任务靶标">
+<br><br>
+（c）水域搜索任务靶标
+</td>
+<td width="15.75%" align="center" valign="top">
+<img src="assets/media/image59.gif" width="100%" alt="水下光束">
+<br><br>
+（d）水下光束
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 2.2　外场作业与水下目标观测示例</p>
 
 &emsp;&emsp;在光照条件设置方面，根据现场实验安排设置日间与夜间采集工况，记录相应采样时段内的天气状况、水下环境照度及背景光功率等信息。日间实验主要考察自然光照及水面反射等因素对水下光通信链路的影响，夜间实验主要用于获取自然背景光相对较弱条件下的通信性能数据。开展昼夜对照分析时，应尽量保持通信设备配置、节点间距、布设深度及收发端指向等条件一致，并记录不同实验时段内水体环境的变化情况。

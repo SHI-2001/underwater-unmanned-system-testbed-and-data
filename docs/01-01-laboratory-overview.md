@@ -147,7 +147,7 @@
 <table width="100%" align="center">
 <tr>
 <td width="39%" align="center">
-<img src="./assets/media/image8.jpeg" width="100%">
+<img src="./assets/media/image8.jpg" width="100%">
 </td>
 <td width="46%" align="center">
 <img src="./assets/media/image9.gif" width="100%" alt="岸坡环境">

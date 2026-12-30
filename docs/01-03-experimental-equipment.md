@@ -55,15 +55,30 @@
 
 &emsp;&emsp;综上所述，实验平台配置的水下机器人、多旋翼无人机及无人船分别从水下作业、空中巡视和水面观测等方面为实际水域实验提供支持。其中，水下机器人是开展水下无线光通信组网、多 AUV 协同搜索及动态目标跟踪研究的主要实验载体，多旋翼无人机与无人船则为实验环境观测、设备布设、现场运行记录及数据回传提供辅助保障。通过不同类型无人装备的组合使用，可获取实验区域的多视角环境信息及多平台运行数据，为本文开展通信约束下的多 AUV 协同决策研究、仿真与实体实验对比及实际水域部署验证提供硬件条件与工程实践基础。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="207"><img src="assets/media/image27.png" alt="DJI Matrice 400" width="189"></td>
-<td align="center" valign="middle" width="207"><img src="assets/media/image28.png" width="189"></td>
-<td align="center" valign="middle" width="207"><img src="assets/media/image29.png" width="194"></td>
-</tr><tr><td align="center" valign="middle" width="207">（a）多旋翼无人机</td>
-<td align="center" valign="middle" width="207">（b）无人船结构示意</td>
-<td align="center" valign="middle" width="207">（c）水下机器人</td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="28.5%" align="center" valign="top">
+<img src="assets/media/image27.png" width="100%" alt="DJI Matrice 400">
+<br><br>
+（a）多旋翼无人机
+</td>
+<td width="36.5%" align="center" valign="top">
+<img src="assets/media/image28.png" width="100%" alt="无人船结构示意">
+<br><br>
+（b）无人船结构示意
+</td>
+<td width="35%" align="center" valign="top">
+<img src="assets/media/image29.png" width="100%" alt="水下机器人">
+<br><br>
+（c）水下机器人
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 1.7　空—水—潜无人装备</p>
+
 <p align="center">表 1.2 空—水—潜装备配置与参数</p>
 
 | **设备**     | **主要技术参数与配置**                                                                                                                                                                                                             |
@@ -116,17 +131,35 @@
 
 &emsp;&emsp;对于本文开展的水下无线光通信组网与多 AUV 协同决策研究，上述数据采集装备能够为实际水域环境观测、目标信息获取、机器人运动状态记录及任务执行过程分析提供辅助实验条件。结合水下无线光通信设备获取的节点通信记录，可进一步分析不同水域环境、机器人运动状态及观测条件下的信息获取与传输情况，并为多 AUV 协同搜索、动态目标跟踪及仿真与实体实验对比分析提供数据支持。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image30.jpeg" alt="图1" width="201"></p>
-<p align="center">（a）履带式水下数据采集机器人</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image31.png" width="148"></p>
-<p align="center">（b）轻小型水下探测机器人</p></td>
-</tr><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image32.png" width="201"></p>
-<p align="center">（c）岸端上位控制站</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image32.png" width="94"></p>
-<p align="center">（d）岸端箱式配套装置</p></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="24.5%" align="center" valign="top">
+<img src="assets/media/image30.jpeg" width="100%">
+<br><br>
+（a）履带式水下数据采集机器人
+</td>
+<td width="21.5%" align="center" valign="top">
+<img src="assets/media/image31.png" width="100%">
+<br><br>
+（b）轻小型水下探测机器人
+</td>
+<td width="37%" align="center" valign="top">
+<img src="assets/media/image32-c.png" width="100%">
+<br><br>
+（c）岸端上位控制站
+</td>
+<td width="17%" align="center" valign="top">
+<img src="assets/media/image32-d.png" width="100%">
+<br><br>
+（d）岸端箱式配套装置
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 1.8　水下数据采集载体与岸端配套设备</p>
+
 <p align="center">表 1.3　数据采集装备配置及同类设备参考参数</p>
 
 | **设备**                 | **配置**                                                             | **参数规格**                                                                                                                              |
@@ -156,17 +189,35 @@
 
 &emsp;&emsp;通过对不同通信距离、收发端对准角度、水体环境及光照条件下的测试结果进行综合分析，可评估水下无线光通信系统在不同工况下的有效通信范围、数据传输能力及链路稳定性，为多水下机器人系统中通信节点间距的设置、通信链路的建立与维持以及多节点通信网络的构建提供实验依据。同时，相关测试结果可为多 AUV 协同搜索任务中的通信约束建模、邻域信息交互机制设计及仿真环境参数设置提供参考，为后续协同搜索算法的仿真分析与实际水域验证奠定基础。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image33.jpeg" width="246"></p>
-<p align="center">（a）水池光通信链路布设</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image34.jpeg" width="247"></p>
-<p align="center">（b）水池光通信链路</p></td>
-</tr><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image35.jpeg" width="247"></p>
-<p align="center">（c）外场近岸光通信链路</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image36.jpeg" width="247"></p>
-<p align="center">（d）外场夜间光通信链路</p></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="26.3%" align="center" valign="top">
+<img src="assets/media/image33.jpeg" width="100%" alt="水池光通信链路布设">
+<br><br>
+（a）水池光通信链路布设
+</td>
+<td width="24.7%" align="center" valign="top">
+<img src="assets/media/image34.jpeg" width="100%" alt="水池光通信链路">
+<br><br>
+（b）水池光通信链路
+</td>
+<td width="23.3%" align="center" valign="top">
+<img src="assets/media/image35.jpeg" width="100%" alt="外场近岸光通信链路">
+<br><br>
+（c）外场近岸光通信链路
+</td>
+<td width="25.7%" align="center" valign="top">
+<img src="assets/media/image36.jpeg" width="100%" alt="外场夜间光通信链路">
+<br><br>
+（d）外场夜间光通信链路
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 1.9　水池与外场水下光通信实验</p>
+
 <a name="section-1-3-4"></a>
 
 ## 1.3.4 水下感知、导航与器件制备

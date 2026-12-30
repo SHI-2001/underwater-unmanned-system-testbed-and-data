@@ -12,14 +12,31 @@
 
 &emsp;&emsp;在多源数据关联过程中，首先根据实验日期、场景类型及实验批次确定不同数据文件之间的对应关系，再根据机器人编号、通信节点编号及采样时间进行细化匹配。对于具有连续时间记录的机器人运行数据与通信性能数据，在核对计时起点后按照统一时间轴进行关联。对于按照测点及采样时段记录的环境数据，则结合机器人所在位置、作业深度及任务执行时间，选取具有代表性的环境观测记录进行匹配。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image118.gif" width="304"></p>
-<p align="center">（a）海底生物目标图像数据</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image119.gif" width="304"></p>
-<p align="center">（b）水下环境原始观测数据</p></td>
-</tr><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image120.gif" width="304"></p>
-<p align="center">（c）水下目标检测结果数据</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image121.GIF" width="304"></p>
-<p align="center">（d）水下场景伪彩色图像数据</p></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="25%" align="center" valign="top">
+<img src="assets/media/image118.gif" width="100%">
+<br><br>
+（a）海底生物目标图像数据
+</td>
+<td width="25%" align="center" valign="top">
+<img src="assets/media/image119.gif" width="100%">
+<br><br>
+（b）水下环境原始观测数据
+</td>
+<td width="25%" align="center" valign="top">
+<img src="assets/media/image120.gif" width="100%">
+<br><br>
+（c）水下目标检测结果数据
+</td>
+<td width="25%" align="center" valign="top">
+<img src="assets/media/image121.GIF" width="100%">
+<br><br>
+（d）水下场景伪彩色图像数据
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 3.1　水下场景图像与处理结果示例</p>

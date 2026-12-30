@@ -273,12 +273,12 @@
 <table width="100%" align="center">
 <tr>
 <td width="33.64%" align="center" valign="top">
-<img src="assets/media/image37.svg" width="100%">
+<img src="assets/media/image37.jpg" width="100%">
 <br><br>
 （a）多波束侧扫声呐
 </td>
 <td width="33.45%" align="center" valign="top">
-<img src="assets/media/image38.svg" width="100%">
+<img src="assets/media/image38.jpg" width="100%">
 <br><br>
 （b）水下三维成像声呐
 </td>

@@ -123,7 +123,7 @@
 <td align="center" valign="middle" width="207"><img src="assets/media/image10.png" alt="声呐观测" width="151"></td>
 </tr></tbody></table>
 
-&emsp;&emsp;（b）丹宁高速水阳段桥梁垮塌现场
+&emsp;&emsp;<p align="center">(b) 丹宁高速水阳段桥梁垮塌现场</p>
 
 <table align="center">
 <tbody><tr><td align="center" valign="middle" width="207"><img src="assets/media/image11.GIF" alt="水域现场" width="269"></td>
@@ -131,27 +131,27 @@
 <td align="center" valign="middle" width="207"><img src="assets/media/image13.gif" alt="水下视频" width="202"></td>
 </tr></tbody></table>
 
-&emsp;&emsp;（c）尖扎黄河特大桥事故现场
+&emsp;&emsp;<p align="center">(c) 尖扎黄河特大桥事故现场</p>
 
 <table align="center">
 <tbody><tr><td align="center" valign="middle" width="310"><img src="assets/media/image14.png" alt="测点与观测记录" width="376"></td>
 <td align="center" valign="middle" width="310"><img src="assets/media/image15.png" alt="水下视频" width="151"></td>
 </tr></tbody></table>
 
-&emsp;&emsp;（d）水下环境探查
+&emsp;&emsp;<p align="center">(d) 水下环境探查</p>
 
 <table align="center">
 <tbody><tr><td align="center" valign="middle" width="305"><img src="assets/media/image16.jpeg" alt="巡检画面" width="296"></td>
 <td align="center" valign="middle" width="315"><img src="assets/media/image17.png" alt="声呐界面" width="151"></td>
 </tr></tbody></table>
 
-&emsp;&emsp;（e）巡航声呐监测
+&emsp;&emsp;<p align="center">(e) 巡航声呐监测</p>
 
 <table align="center">
 <tbody><tr><td align="center" valign="middle" width="620"><img src="assets/media/image18.gif" alt="采捕作业" width="269"></td>
 </tr></tbody></table>
 
-&emsp;&emsp;（f）海洋牧场采捕
+&emsp;&emsp;<p align="center">(f) 海洋牧场采捕</p>
 
 <p align="center">图 1.3　水下无人系统代表性工程应用</p>
 

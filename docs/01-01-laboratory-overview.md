@@ -54,15 +54,32 @@
 
 &emsp;&emsp;依托历届全国水下机器人大赛的组织实施及近海现场实验，研究团队在水下机器人系统集成、设备检查与调试、海上实验平台搭建、机器人布放与回收、现场运行监测及任务执行等方面积累了丰富的工程实践经验。在实际水域实验过程中，机器人需要适应不同水深、水体能见度、环境光照及水流条件，并协调完成环境信息采集、运动状态调整、通信链路建立及任务指令执行等操作。相关实验经验有助于分析自然水域环境对机器人感知、通信及运动控制性能的影响，为合理制定实验方案、确定设备布放方式、设置任务参数及开展系统性能评估提供参考。[<u>央视网《24小时》视频</u>](https://tv.cctv.com/2026/09/20/VIDECEtVRYVLcbU4QV0ddjZ9260920.shtml)
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="276"><p align="center"><img src="assets/media/image1.jpg" alt="2017 年首届大赛启动仪式" width="290"></p>
-<p align="center">(a) 2017 年首届大赛启动仪式</p></td>
-<td align="center" valign="middle" width="152"><p align="center"><img src="assets/media/image2.jpg" alt="水下机器人目标抓取画面" width="150"></p>
-<p align="center">(b) 水下机器人目标抓取</p></td>
-<td align="center" valign="middle" width="192"><p align="center"><img src="assets/media/image3.jpg" alt="2026 年第十届大赛展示现场" width="231"></p>
-<p align="center">(c) 2026 年第十届大赛展示现场</p></td>
-</tr></tbody></table>
-<p align="center">图 1.1　全国水下机器人大赛现场与目标抓取画面</p>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="42%" align="center" valign="top">
+<img src="assets/media/image1.jpg" width="100%" alt="2017 年首届大赛启动仪式">
+<br><br>
+(a) 2017 年首届大赛启动仪式
+</td>
+<td width="24%" align="center" valign="top">
+<img src="assets/media/image2.jpg" width="96%" alt="水下机器人目标抓取画面">
+<br><br>
+(b) 水下机器人目标抓取
+</td>
+<td width="34%" align="center" valign="top">
+<img src="assets/media/image3.jpg" width="100%" alt="2026 年第十届大赛展示现场">
+<br><br>
+(c) 2026 年第十届大赛展示现场
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center">
+图 1.1　全国水下机器人大赛现场与目标抓取画面
+</p>
+
 <a name="section-1-1-3"></a>
 
 ## 1.1.3海洋垂域数据平台
@@ -91,7 +108,9 @@
 
 &emsp;&emsp;在平台实际运行过程中，“北溟灵枢——海洋具身智能云脑工场”通过真实水域数据采集、云端模型训练、虚拟场景验证及实体装备部署等环节，构建面向海洋具身智能系统的持续迭代机制。如图 1.2 所示，该机制主要包括进入真实海洋、发现新的问题、沉淀新的数据、形成新的能力、回到真实装备及推动持续进化六个阶段，通过云端与装备端之间的信息交互，实现真实海洋环境、虚拟仿真环境与智能装备之间的协同联动。
 
-<p align="center"><img src="assets/media/image4.png" width="654"></p>
+<p align="center">
+<img src="assets/media/image4.png" width="100%">
+</p>
 
 <p align="center">图 1.2　“北溟灵枢——海洋具身智能云脑工场”</p>
 
@@ -109,52 +128,87 @@
 
 &emsp;&emsp;依托水下机器人、声呐探测、水下成像及岸端控制等装备，平台围绕水域应急救援、水下巡检和海洋牧场生产作业开展了装备示范与现场应用。不同场景对装备的要求各有侧重。应急救援强调设备的现场布放和低能见度条件下的目标搜索，水下巡检关注沿线环境及设施状态的连续记录，海洋牧场作业则需要结合水下影像辨识采捕对象并记录作业过程。图 1.3 汇集了上述场景中的代表性案例，展示了装备布放、声呐观测、水下视频采集及现场作业等环节。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="207"><img src="assets/media/image5.jpeg" alt="装备展示" width="239"></td>
-<td align="center" valign="middle" width="207"><img src="assets/media/image6.jpeg" alt="现场布放" width="239"></td>
-<td align="center" valign="middle" width="207"><img src="assets/media/image7.jpeg" alt="设备与浮标" width="239"></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tr>
+<td width="33%" align="center">
+<img src="./assets/media/image5.jpeg" width="100%">
+</td>
+<td width="34%" align="center">
+<img src="./assets/media/image6.jpeg" width="100%">
+</td>
+<td width="33%" align="center">
+<img src="./assets/media/image7.jpeg" width="100%">
+</td>
+</tr>
+</table>
 
-&emsp;&emsp;<p align="center">（a）国家华北区域救援中心示范</p>
+<p align="center">(a) 国家华北区域救援中心示范</p>
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="207"><img src="assets/media/image8.jpeg" alt="水面作业" width="229"></td>
-<td align="center" valign="middle" width="207"><img src="assets/media/image9.GIF" alt="岸坡环境" width="269"></td>
-<td align="center" valign="middle" width="207"><img src="assets/media/image10.png" alt="声呐观测" width="151"></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tr>
+<td width="39%" align="center">
+<img src="./assets/media/image8.jpeg" width="100%">
+</td>
+<td width="46%" align="center">
+<img src="./assets/media/image9.gif" width="100%" alt="岸坡环境">
+</td>
+<td width="15%" align="center">
+<img src="./assets/media/image10.png" width="100%">
+</td>
+</tr>
+</table>
 
-&emsp;&emsp;<p align="center">(b) 丹宁高速水阳段桥梁垮塌现场</p>
+<p align="center">(b) 丹宁高速水阳段桥梁垮塌现场</p>
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="207"><img src="assets/media/image11.GIF" alt="水域现场" width="269"></td>
-<td align="center" valign="middle" width="207"><img src="assets/media/image12.gif" alt="声呐观测" width="269"></td>
-<td align="center" valign="middle" width="207"><img src="assets/media/image13.gif" alt="水下视频" width="202"></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tr>
+<td width="36%" align="center">
+<img src="./assets/media/image11.png" width="100%" alt="水域现场">
+</td>
+<td width="36%" align="center">
+<img src="./assets/media/image12.gif" width="100%" alt="声呐观测">
+</td>
+<td width="28%" align="center">
+<img src="./assets/media/image13.gif" width="100%" alt="水下视频">
+</td>
+</tr>
+</table>
 
-&emsp;&emsp;<p align="center">(c) 尖扎黄河特大桥事故现场</p>
+<p align="center">(c) 尖扎黄河特大桥事故现场</p>
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="310"><img src="assets/media/image14.png" alt="测点与观测记录" width="376"></td>
-<td align="center" valign="middle" width="310"><img src="assets/media/image15.png" alt="水下视频" width="151"></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tr>
+<td width="66%" align="center">
+<img src="./assets/media/image14.png" width="100%">
+</td>
+<td width="34%" align="center">
+<img src="./assets/media/image15.png" width="100%">
+</td>
+</tr>
+</table>
 
-&emsp;&emsp;<p align="center">(d) 水下环境探查</p>
+<p align="center">(d) 水下环境探查</p>
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="305"><img src="assets/media/image16.jpeg" alt="巡检画面" width="296"></td>
-<td align="center" valign="middle" width="315"><img src="assets/media/image17.png" alt="声呐界面" width="151"></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tr>
+<td width="66%" align="center">
+<img src="./assets/media/image16.jpeg" width="100%">
+</td>
+<td width="34%" align="center">
+<img src="./assets/media/image17.png" width="100%">
+</td>
+</tr>
+</table>
 
-&emsp;&emsp;<p align="center">(e) 巡航声呐监测</p>
+<p align="center">(e) 巡航声呐监测</p>
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="620"><img src="assets/media/image18.gif" alt="采捕作业" width="269"></td>
-</tr></tbody></table>
+<p align="center">
+<img src="./assets/media/image18.gif" width="70%" alt="采捕作业">
+</p>
 
-&emsp;&emsp;<p align="center">(f) 海洋牧场采捕</p>
+<p align="center">(f) 海洋牧场采捕</p>
 
 <p align="center">图 1.3　水下无人系统代表性工程应用</p>
-
 &emsp;&emsp;水域应急救援。团队在国家华北区域救援中心开展装备示范，展示了岸边设备准备、机器人布放和水面接应等现场环节。此类示范将机器人入水前检查、水下观测与水面协同纳入同一作业流程，可用于检验装备在不同岸线条件下的布放方式和现场配合流程。丹宁高速水阳段桥梁垮塌和尖扎黄河特大桥事故的现场资料进一步呈现了复杂水域中的观测条件。其中，水域作业照片可用于回顾岸坡地形、水面环境及装备布设位置，声呐图像和水下视频可用于查看探测区域内的水下结构与环境特征。结合现场照片与水下观测记录，可以回顾设备布设、探测范围和观测结果之间的关系，为同类场景的作业方案制定提供参考。
 
 &emsp;&emsp;针对低能见度环境中的水下目标搜索需求，团队与应急管理部上海消防研究所合作开展前视声呐人体目标检测研究，并发表《基于改进YOLO11n的水下前视声呐人体目标检测算法》。在水下视频难以辨识目标轮廓时，前视声呐可提供目标及其周边区域的回波图像。相关研究利用目标检测算法从声呐图像中提取候选目标区域，为操作人员复核疑似目标、确定后续重点观测区域提供辅助信息。

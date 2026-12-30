@@ -128,82 +128,38 @@
 
 &emsp;&emsp;依托水下机器人、声呐探测、水下成像及岸端控制等装备，平台围绕水域应急救援、水下巡检和海洋牧场生产作业开展了装备示范与现场应用。不同场景对装备的要求各有侧重。应急救援强调设备的现场布放和低能见度条件下的目标搜索，水下巡检关注沿线环境及设施状态的连续记录，海洋牧场作业则需要结合水下影像辨识采捕对象并记录作业过程。图 1.3 汇集了上述场景中的代表性案例，展示了装备布放、声呐观测、水下视频采集及现场作业等环节。
 
-<table width="100%" align="center">
-<tr>
-<td width="33%" align="center">
-<img src="./assets/media/image5.jpeg" width="100%">
-</td>
-<td width="34%" align="center">
-<img src="./assets/media/image6.jpeg" width="100%">
-</td>
-<td width="33%" align="center">
-<img src="./assets/media/image7.jpeg" width="100%">
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="./assets/media/image5.jpeg" width="33.295%"><img src="./assets/media/image6.jpeg" width="33.409%"><img src="./assets/media/image7.jpeg" width="33.296%">
+</p>
 
 <p align="center">(a) 国家华北区域救援中心示范</p>
 
-<table width="100%" align="center">
-<tr>
-<td width="39%" align="center">
-<img src="./assets/media/image8.jpg" width="100%">
-</td>
-<td width="46%" align="center">
-<img src="./assets/media/image9.gif" width="100%" alt="岸坡环境">
-</td>
-<td width="15%" align="center">
-<img src="./assets/media/image10.png" width="100%">
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="./assets/media/image8.jpg" width="39.083%"><img src="./assets/media/image9.png" width="46.599%"><img src="./assets/media/image10.png" width="14.318%">
+</p>
 
 <p align="center">(b) 丹宁高速水阳段桥梁垮塌现场</p>
 
-<table width="100%" align="center">
-<tr>
-<td width="36%" align="center">
-<img src="./assets/media/image11.png" width="100%" alt="水域现场">
-</td>
-<td width="36%" align="center">
-<img src="./assets/media/image12.gif" width="100%" alt="声呐观测">
-</td>
-<td width="28%" align="center">
-<img src="./assets/media/image13.gif" width="100%" alt="水下视频">
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="./assets/media/image11.png" width="30.538%"><img src="./assets/media/image12.gif" width="39.693%"><img src="./assets/media/image13.gif" width="29.769%">
+</p>
 
 <p align="center">(c) 尖扎黄河特大桥事故现场</p>
 
-<table width="100%" align="center">
-<tr>
-<td width="66%" align="center">
-<img src="./assets/media/image14.png" width="100%">
-</td>
-<td width="34%" align="center">
-<img src="./assets/media/image15.png" width="100%">
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="./assets/media/image14.png" width="66.327%"><img src="./assets/media/image15.png" width="33.673%">
+</p>
 
 <p align="center">(d) 水下环境探查</p>
 
-<table width="100%" align="center">
-<tr>
-<td width="66%" align="center">
-<img src="./assets/media/image16.jpeg" width="100%">
-</td>
-<td width="34%" align="center">
-<img src="./assets/media/image17.png" width="100%">
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="./assets/media/image16.jpeg" width="66.268%"><img src="./assets/media/image17.png" width="33.732%">
+</p>
 
 <p align="center">(e) 巡航声呐监测</p>
 
 <p align="center">
-<img src="./assets/media/image18.gif" width="70%" alt="采捕作业">
+<img src="./assets/media/image18.gif" width="50%">
 </p>
 
 <p align="center">(f) 海洋牧场采捕</p>

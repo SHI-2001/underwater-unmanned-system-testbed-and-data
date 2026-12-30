@@ -134,22 +134,22 @@
 <table width="100%" align="center">
 <tbody>
 <tr>
-<td width="24.5%" align="center" valign="top">
+<td width="27.56%" align="center" valign="top">
 <img src="assets/media/image30.jpeg" width="100%">
 <br><br>
 （a）履带式水下数据采集机器人
 </td>
-<td width="21.5%" align="center" valign="top">
+<td width="24.21%" align="center" valign="top">
 <img src="assets/media/image31.png" width="100%">
 <br><br>
 （b）轻小型水下探测机器人
 </td>
-<td width="37%" align="center" valign="top">
+<td width="31.83%" align="center" valign="top">
 <img src="assets/media/image32-c.png" width="100%">
 <br><br>
 （c）岸端上位控制站
 </td>
-<td width="17%" align="center" valign="top">
+<td width="16.40%" align="center" valign="top">
 <img src="assets/media/image32-d.png" width="100%">
 <br><br>
 （d）岸端箱式配套装置
@@ -270,18 +270,43 @@
 
 &emsp;&emsp;对于本文开展的水下无线光网络通信约束下的多 AUV 协同决策研究，上述感知与导航设备能够为智能体局部环境观测、目标状态获取、机器人运动轨迹分析及实际搜索区域描述提供实验条件。通过结合各 AUV 的环境感知信息、导航定位记录及节点间通信日志，可进一步分析局部观测范围、节点相对位置、信息更新频率及通信链路变化对多智能体协同决策的影响，为协同搜索与动态目标跟踪任务中的状态空间构建、感知约束设置、通信网络建模及任务性能评价提供数据基础与技术支撑。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="207"><p align="center"><img src="assets/media/image37.jpeg" width="141"></p>
-<p align="center">（a）多波束侧扫声呐</p></td>
-<td colspan="2" align="center" valign="middle" width="207"><p align="center"><img src="assets/media/image38.jpeg" width="139"></p>
-<p align="center">（b）水下三维成像声呐</p></td>
-<td align="center" valign="middle" width="207"><p align="center"><img src="assets/media/image39.jpeg" width="189"></p>
-<p align="center">（c）高频前视声呐</p></td>
-</tr><tr><td colspan="2" align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image40.png" width="252"></p>
-<p align="center">（d）双光多目立体感知设备</p></td>
-<td colspan="2" align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image41.jpeg" width="189"></p>
-<p align="center">（e）水下三维摄影测量系统</p></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tr>
+<td width="33.64%" align="center" valign="top">
+<img src="assets/media/image37.svg" width="100%">
+<br><br>
+（a）多波束侧扫声呐
+</td>
+<td width="33.45%" align="center" valign="top">
+<img src="assets/media/image38.svg" width="100%">
+<br><br>
+（b）水下三维成像声呐
+</td>
+<td width="32.91%" align="center" valign="top">
+<img src="assets/media/image39.jpeg" width="100%">
+<br><br>
+（c）高频前视声呐
+</td>
+</tr>
+</table>
+
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="56.75%" align="center" valign="top">
+<img src="assets/media/image40.png" width="100%">
+<br><br>
+（d）双光多目立体感知设备
+</td>
+<td width="43.25%" align="center" valign="top">
+<img src="assets/media/image41.jpeg" width="100%">
+<br><br>
+（e）水下三维摄影测量系统
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 1.10　水下声学与光学感知设备</p>
 <p align="center">表 1.4　感知、导航与器件制备设备主要参数</p>
 

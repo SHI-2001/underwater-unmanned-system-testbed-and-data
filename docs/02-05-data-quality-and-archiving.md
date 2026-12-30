@@ -26,14 +26,28 @@
 
 &emsp;&emsp;（6）数据分类存储与归档。 完成数据质量检查后，按照实验批次、数据类型及处理阶段对采集资料进行分类归档。归档内容主要包括原始采集数据、现场实验记录、设备配置文件、数据质量检查记录、数据标注文件、处理后数据及相关说明文档。原始数据独立保存，后续的数据清洗、格式转换、时间校正及统计处理均在相应的数据副本上进行，以保证原始实验记录的完整性。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="236"><p align="center"><img src="assets/media/image64.png" width="228"></p>
-<p align="center">（a）可见光目标检测</p></td>
-<td align="center" valign="middle" width="236"><p align="center"><img src="assets/media/image65.png" width="381"></p>
-<p align="center">（b）前视声呐图像</p></td>
-<td align="center" valign="middle" width="149"><p align="center"><img src="assets/media/image66.png" width="113"></p>
-<p align="center">（c）点云融合结果</p></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td align="center" valign="top">
+<img src="assets/media/image64.png" width="392">
+<br>
+（a）可见光目标检测
+</td>
+<td align="center" valign="top">
+<img src="assets/media/image65.png" width="393">
+<br>
+（b）前视声呐图像
+</td>
+<td align="center" valign="top">
+<img src="assets/media/image66.png" width="142">
+<br>
+（c）点云融合结果
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 2.5　数据采集拟支持的水下感知任务</p>
 
 &emsp;&emsp;对于经过处理的数据文件，记录其对应的原始文件名称、处理时间、处理方法、参数设置及版本信息，使不同阶段的数据能够相互追溯。对于补采数据、异常数据及存在缺测情况的实验批次，单独保存相应的数据说明与复核记录，明确其适用范围及使用限制。数据归档的主要内容如表 2.1 所示。

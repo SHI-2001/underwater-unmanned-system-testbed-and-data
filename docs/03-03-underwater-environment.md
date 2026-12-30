@@ -8,20 +8,90 @@
 
 <p align="center">表 3.2　水体环境数据字段及说明</p>
 
-| **序号** | **数据字段** | **单位或类型** | **数据说明**                           |
-|----------|--------------|----------------|----------------------------------------|
-| 1        | 天气         | 文本           | 采集时的天气状况                       |
-| 2        | 采样时段     | 时间区间       | 环境参数对应的采集时间范围             |
-| 3        | 实验场景     | 文本           | 室内水池、近岸或近海水域等             |
-| 4        | 昼夜条件     | 类别           | 区分日间与夜间采集条件                 |
-| 5        | 采样位置     | 测点编号       | 区分不同空间采样位置                   |
-| 6        | 水深         | m              | 记录测点对应的水深，另注明实际采样层位 |
-| 7        | 水下环境照度 | lx             | 表征水下环境的光照水平                 |
-| 8        | 浊度         | NTU            | 表征水体浑浊程度                       |
-| 9        | 叶绿素浓度   | μg·L⁻¹         | 表征水体中叶绿素含量                   |
-| 10       | 悬浮物浓度   | mg·L⁻¹         | 表征水体中悬浮物含量                   |
-| 11       | 背景光功率   | μW             | 表征接收端的背景光功率水平             |
-| 12       | 水温         | °C             | 记录相应测点的水体温度                 |
+<table align="center">
+  <thead>
+    <tr>
+      <th>序号</th>
+      <th>数据字段</th>
+      <th>单位或类型</th>
+      <th>数据说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">1</td>
+      <td>天气</td>
+      <td align="center">文本</td>
+      <td>采集时的天气状况</td>
+    </tr>
+    <tr>
+      <td align="center">2</td>
+      <td>采样时段</td>
+      <td align="center">时间区间</td>
+      <td>环境参数对应的采集时间范围</td>
+    </tr>
+    <tr>
+      <td align="center">3</td>
+      <td>实验场景</td>
+      <td align="center">文本</td>
+      <td>室内水池、近岸或近海水域等</td>
+    </tr>
+    <tr>
+      <td align="center">4</td>
+      <td>昼夜条件</td>
+      <td align="center">类别</td>
+      <td>区分日间与夜间采集条件</td>
+    </tr>
+    <tr>
+      <td align="center">5</td>
+      <td>采样位置</td>
+      <td align="center">测点编号</td>
+      <td>区分不同空间采样位置</td>
+    </tr>
+    <tr>
+      <td align="center">6</td>
+      <td>水深</td>
+      <td align="center">m</td>
+      <td>记录测点对应的水深，另注明实际采样层位</td>
+    </tr>
+    <tr>
+      <td align="center">7</td>
+      <td>水下环境照度</td>
+      <td align="center">lx</td>
+      <td>表征水下环境的光照水平</td>
+    </tr>
+    <tr>
+      <td align="center">8</td>
+      <td>浊度</td>
+      <td align="center">NTU</td>
+      <td>表征水体浑浊程度</td>
+    </tr>
+    <tr>
+      <td align="center">9</td>
+      <td>叶绿素浓度</td>
+      <td align="center">μg·L<sup>−1</sup></td>
+      <td>表征水体中叶绿素含量</td>
+    </tr>
+    <tr>
+      <td align="center">10</td>
+      <td>悬浮物浓度</td>
+      <td align="center">mg·L<sup>−1</sup></td>
+      <td>表征水体中悬浮物含量</td>
+    </tr>
+    <tr>
+      <td align="center">11</td>
+      <td>背景光功率</td>
+      <td align="center">μW</td>
+      <td>表征接收端的背景光功率水平</td>
+    </tr>
+    <tr>
+      <td align="center">12</td>
+      <td>水温</td>
+      <td align="center">°C</td>
+      <td>记录相应测点的水体温度</td>
+    </tr>
+  </tbody>
+</table>
 
 &emsp;&emsp;为直观展示水体环境参数数据的记录形式、字段组成及不同实验条件下的环境特征，本文选取部分具有代表性的水体环境参数采集记录进行展示。考虑到原始数据量较大，文档中节选不同实验日期、天气条件、实验场景、采样时段及测点位置下的环境数据，保留相应的水体光学参数、环境光照条件及水体理化参数等信息。部分水体环境参数数据如下所示，完整数据文件及相关说明材料通过 GitHub 提供，便于后续数据查阅、统计分析及实验结果复核。
 

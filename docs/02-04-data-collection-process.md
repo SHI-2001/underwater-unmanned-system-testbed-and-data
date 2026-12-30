@@ -50,19 +50,42 @@
 
 &emsp;&emsp;（4）节点间光通信性能数据采集。 在水下无线光通信实验过程中，根据预设实验方案布设光通信节点，记录收发设备编号、节点间距、布设深度、相对指向及对应的水域环境条件。完成通信链路建立后，在相应工况下开展数据传输测试，并分别保留发送端与接收端的通信记录。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="421"><p align="center"><img src="assets/media/image60.png" width="450"></p>
-<p align="center">（a）声呐回波与目标提示</p></td>
-<td align="center" valign="middle" width="199"><p align="center"><img src="assets/media/image61.png" width="132"></p>
-<p align="center">（b）量程、回传与录制设置区</p></td>
-</tr></tbody></table>
-<p align="center">图 2.3 声呐画面与源文件录制设置</p>
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image62.png" width="296"></p>
-<p align="center">（a）自主作业监控界面</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image63.png" width="281"></p>
-<p align="center">（b）人机协同作业水下画面</p></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="75.85%" align="center" valign="top">
+<img src="assets/media/image60.png" width="100%" alt="声呐回波与目标提示">
+<br><br>
+（a）声呐回波与目标提示
+</td>
+<td width="24.15%" align="center" valign="top">
+<img src="assets/media/image61.png" width="100%" alt="量程、回传与录制设置区">
+<br><br>
+（b）量程、回传与录制设置区
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center">图 2.3　声呐画面与源文件录制设置</p>
+
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="51.23%" align="center" valign="top">
+<img src="assets/media/image62.png" width="100%" alt="自主作业监控界面">
+<br><br>
+（a）自主作业监控界面
+</td>
+<td width="48.77%" align="center" valign="top">
+<img src="assets/media/image63.png" width="100%" alt="人机协同作业水下画面">
+<br><br>
+（b）人机协同作业水下画面
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 2.4　机器人运行与现场作业记录示例</p>
 
 &emsp;&emsp;在不同通信距离及光照条件下，采集或统计信噪比、丢包率、误码率、通信时延、吞吐量及通信能耗等参数。对于固定节点通信实验，在调整节点间距或收发端指向后，记录工况变化时间及对应的通信测试结果。对于移动节点通信实验，结合机器人运行状态及运动轨迹，记录节点间通信链路随相对位置及姿态变化的情况，重点关注通信质量下降、数据传输中断及链路恢复等事件。

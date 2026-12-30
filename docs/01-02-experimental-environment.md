@@ -18,15 +18,30 @@
 
 &emsp;&emsp;在水下无线光通信实验中，可通过调整收发节点的间距、相对朝向和布设深度，设置不同的链路工况，也可引入局部遮挡或节点相对运动，观察链路建立、保持与中断过程。测试时同步记录节点布设条件、机器人运动状态和通信日志，用于比较不同工况下的分组接收成功率、传输时延及链路可用性。对于同一工况，可按相同的布设方式和实验流程开展多次测试，以检查结果的一致性，并为后续近岸与近海实验的设备配置、参数选取和数据采集方案提供依据。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="206"><p align="center"><img src="assets/media/image19.jpeg" width="204"></p>
-<p align="center">（a）实验室整体环境</p></td>
-<td align="center" valign="middle" width="215"><p align="center"><img src="assets/media/image20.jpeg" width="204"></p>
-<p align="center">（b）水池内部实验场景</p></td>
-<td align="center" valign="middle" width="198"><p align="center"><img src="assets/media/image21.jpeg" width="204"></p>
-<p align="center">（c）水池设施现场</p></td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="42.5%" align="center" valign="top">
+<img src="assets/media/image19.jpeg" width="100%">
+<br><br>
+（a）实验室整体环境
+</td>
+<td width="26%" align="center" valign="top">
+<img src="assets/media/image20.jpeg" width="100%">
+<br><br>
+（b）水池内部实验场景
+</td>
+<td width="31.5%" align="center" valign="top">
+<img src="assets/media/image21.jpeg" width="100%">
+<br><br>
+（c）水池设施现场
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 1.4　水池实验室布局及现场</p>
+
 <a name="section-1-2-2"></a>
 
 ## 1.2.2 近海实验环境
@@ -39,13 +54,25 @@
 
 &emsp;&emsp;为分析不同水域环境对水下无线光通信性能的影响，实验过程中同步记录装置间距、布设深度、水深、水体能见度、环境光照、水流及水面波动等信息，并将相关环境参数与相应的通信链路测试数据进行对应。通过对比室内水池、半开放近岸水域和开放近海水域中的实验结果，结合设备配置、布设方式及水域环境条件，分析不同实验条件下的链路可用性与通信性能差异，为水下无线光通信设备的参数设置、现场部署以及多水下机器人协同作业中的通信方案设计提供实验依据。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image22.png" alt="（a）水上浮动平台作业现场" width="280"></p>
-<p align="center">（a）水上浮动平台作业现场</p></td>
-<td align="center" valign="middle" width="310"><p align="center"><img src="assets/media/image23.png" alt="（b）水上平台设备布放现场" width="195"></p>
-<p align="center">（b）水上平台设备布放现场</p></td>
-</tr></tbody></table>
-<p align="center">图 1.5 水下实验平台</p>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="58.5%" align="center" valign="top">
+<img src="assets/media/image22.png" width="100%" alt="水上浮动平台作业现场">
+<br><br>
+（a）水上浮动平台作业现场
+</td>
+<td width="41.5%" align="center" valign="top">
+<img src="assets/media/image23.png" width="100%" alt="水上平台设备布放现场">
+<br><br>
+（b）水上平台设备布放现场
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center">图 1.5　水下实验平台</p>
+
 <a name="section-1-2-3"></a>
 
 ## 1.2.3 计算资源
@@ -56,12 +83,26 @@
 
 &emsp;&emsp;计算资源与数据管理条件分别承担实体调试、算法计算和结果整理的作用。通过将现场环境观测、节点运行状态及通信记录与模型输入对应，可以分析实际测试条件下的链路变化，并检查仿真设定与设备运行之间的差异。这种相互配合的实验基础，使研究能够由算法对比逐步延伸至物理链路测试和多节点系统验证。计算设备、服务平台架构及管理界面见图1.6。
 
-<table align="center">
-<tbody><tr><td align="center" valign="middle" width="207"><img src="assets/media/image24.jpeg" width="208"></td>
-<td align="center" valign="middle" width="170"><img src="assets/media/image25.png" width="181"></td>
-<td colspan="2" align="center" valign="middle" width="244"><img src="assets/media/image26.png" width="243"></td>
-</tr><tr><td align="center" valign="middle" width="207">（a）服务器设备</td>
-<td colspan="2" align="center" valign="middle" width="207">（b）人工智能服务平台架构</td>
-<td align="center" valign="middle" width="207">（c）存储管理与资源监控界面</td>
-</tr></tbody></table>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td width="44%" align="center" valign="top">
+<img src="assets/media/image24.jpeg" width="100%">
+<br><br>
+（a）服务器设备
+</td>
+<td width="23.5%" align="center" valign="top">
+<img src="assets/media/image25.png" width="100%">
+<br><br>
+（b）人工智能服务平台架构
+</td>
+<td width="32.5%" align="center" valign="top">
+<img src="assets/media/image26.png" width="100%">
+<br><br>
+（c）存储管理与资源监控界面
+</td>
+</tr>
+</tbody>
+</table>
+
 <p align="center">图 1.6　计算设备、服务平台架构与管理界面</p>

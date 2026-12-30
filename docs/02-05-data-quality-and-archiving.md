@@ -29,13 +29,13 @@
 <table width="100%" align="center">
 <tbody>
 <tr>
-<td width="61.5%" align="center" valign="top">
-<img src="assets/media/image65.png" width="615" alt="前视声呐图像">
+<td width="57.3%" align="center" valign="top">
+<img src="assets/media/image65.png" width="573" alt="前视声呐图像">
 <br><br>
 （a）前视声呐图像
 </td>
-<td width="38.5%" align="center" valign="top">
-<img src="assets/media/image66.png" width="385" alt="点云融合结果">
+<td width="42.7%" align="center" valign="top">
+<img src="assets/media/image66.png" width="427" alt="点云融合结果">
 <br><br>
 （b）点云融合结果
 </td>

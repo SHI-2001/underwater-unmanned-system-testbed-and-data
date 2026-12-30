@@ -115,7 +115,7 @@
 <td align="center" valign="middle" width="207"><img src="assets/media/image7.jpeg" alt="设备与浮标" width="239"></td>
 </tr></tbody></table>
 
-&emsp;&emsp;（a）国家华北区域救援中心示范
+&emsp;&emsp;<p align="center">（a）国家华北区域救援中心示范</p>
 
 <table align="center">
 <tbody><tr><td align="center" valign="middle" width="207"><img src="assets/media/image8.jpeg" alt="水面作业" width="229"></td>
